@@ -15,6 +15,18 @@ LANGUAGES = {
     "es": ("Español", "Idiomas"), "de": ("Deutsch", "Sprachen"),
     "fr": ("Français", "Langues"),
 }
+DEMO_TEXT = {
+    "en": ("3D House", "Test the form", "Demo form. Use sample details. No enquiry is sent."),
+    "es": ("Casa 3D", "Probar el formulario", "Formulario de prueba. Usa datos ficticios. No se envía ninguna solicitud."),
+    "de": ("3D-Haus", "Formular testen", "Demoformular. Verwenden Sie Beispieldaten. Es wird keine Anfrage gesendet."),
+    "fr": ("Maison 3D", "Tester le formulaire", "Formulaire de démonstration. Utilisez des exemples. Aucune demande n’est envoyée."),
+}
+PROJECT_SAMPLE = {
+    "en": ("These are example designs. The same house image is used for illustration.", "House image used for illustration"),
+    "es": ("Estos son diseños de ejemplo. Se utiliza la misma imagen de una casa a modo ilustrativo.", "Imagen ilustrativa de una casa"),
+    "de": ("Dies sind Beispielentwürfe. Für alle Entwürfe dient dasselbe Hausbild zur Veranschaulichung.", "Hausbild zur Veranschaulichung"),
+    "fr": ("Ces modèles sont des exemples. La même image de maison est utilisée à titre illustratif.", "Image de maison à titre illustratif"),
+}
 ASSET_FOLDERS = ("css/", "js/", "images/", "videos/")
 LOCALIZED_ATTRIBUTES = {"alt", "aria-label", "content", "placeholder", "title"}
 CYRILLIC = re.compile(r"[А-Яа-яЁё]")
@@ -135,12 +147,49 @@ def switcher(language, page):
     return generated([f'<nav class="locale-nav" aria-label="{label}"><ul>{"".join(links)}</ul></nav>'], "        ")
 
 
+def international_demo(document, language, page, mapping):
+    brand, action, note = map(escape, DEMO_TEXT[language])
+    document = re.sub(
+        r'<img src="../images/logo\.png" alt="" class="logo(?:-footer)?-img">',
+        f'<span class="demo-wordmark">{brand}</span>',
+        document,
+    )
+    phone = escape(mapping["Телефон: +7 (XXX) XXX-XX-XX"][language], quote=False)
+    document = re.sub(rf'^[ \t]*<p>{re.escape(phone)}</p>\n', "", document, flags=re.M)
+    document = document.replace(
+        '<p>Email: info@home3d.ru</p>',
+        f'<p><a href="index.html#request-form">{action}</a></p>',
+    )
+    for source in ("Заполните форму — мы свяжемся с вами", "Расскажите о вашем проекте, и мы подготовим предложение"):
+        translated = escape(mapping[source][language], quote=False)
+        document = document.replace(f'<p class="block-caption">{translated}</p>', f'<p class="block-caption">{note}</p>')
+    document = re.sub(
+        r'(<form class="(?:form-request|request-form custom-project-form)" id="(?:requestForm|customProjectForm)")>',
+        r'\1 data-local-demo autocomplete="off">',
+        document,
+    )
+    form_button = escape(mapping["Отправить заявку"][language], quote=False)
+    document = document.replace(
+        f'<button type="submit" class="btn-primary btn-large">{form_button}</button>',
+        f'<button type="submit" class="btn-primary btn-large" disabled>{action}</button>',
+    )
+    if page == "projects":
+        caption, illustration = map(escape, PROJECT_SAMPLE[language])
+        previous = escape(mapping["Выберите готовое решение под ваши задачи"][language], quote=False)
+        document = document.replace(f'<p class="block-caption">{previous}</p>', f'<p class="block-caption">{caption}</p>')
+        document = re.sub(r'(<img src="../images/hero/hero-main\.jpg"\s+alt=")[^"]*("\s+class="gallery-main-image")',
+                          rf'\g<1>{illustration}\2', document)
+        document = re.sub(r'^ {32}<div class="gallery-thumbnails">.*?\n {32}</div>\n', "", document, flags=re.M | re.S)
+    return document.replace('    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>\n', "")
+
+
 def page_output(language, page, mapping):
     document = original(page)
     if language != "ru":
         translator = Translate(language, mapping)
         translator.feed(document)
         document = "\n".join(line.rstrip() for line in "".join(translator.html).split("\n"))
+        document = international_demo(document, language, page, mapping)
         if "</main>" not in document:
             document = document.replace("</header>", "</header>\n    <main>", 1)
             document = document.replace('    <footer class="site-footer">', '    </main>\n    <footer class="site-footer">', 1)

@@ -22,7 +22,7 @@
 <body>
     <header class="site-header">
         <div class="container header-inner">
-            <a href="index.html" class="logo"><img src="../images/logo.png" alt="" class="logo-img"></a>
+            <a href="index.html" class="logo"><span class="demo-wordmark">3D-Haus</span></a>
             <button class="mobile-menu-toggle" aria-label="Menü">
                 <span></span>
                 <span></span>
@@ -137,9 +137,9 @@
                 <div class="block-head block-head-center">
                     <div class="block-line"></div>
                     <h2 class="block-title">Angebot anfragen.</h2>
-                    <p class="block-caption">Füllen Sie das Formular aus. Wir melden uns bei Ihnen.</p>
+                    <p class="block-caption">Demoformular. Verwenden Sie Beispieldaten. Es wird keine Anfrage gesendet.</p>
                 </div>
-                <form class="form-request" id="requestForm">
+                <form class="form-request" id="requestForm" data-local-demo autocomplete="off">
                     <div class="form-row">
                         <div class="form-field">
                             <label for="name">Name *</label>
@@ -158,7 +158,7 @@
                         <label for="message">Nachricht</label>
                         <textarea id="message" name="message" rows="4"></textarea>
                     </div>
-                    <button type="submit" class="btn-primary btn-large">Anfrage senden</button>
+                    <button type="submit" class="btn-primary btn-large" disabled>Formular testen</button>
                 </form>
             </div>
         </section>
@@ -171,7 +171,7 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <a href="index.html" class="logo-footer"><img src="../images/logo.png" alt="" class="logo-footer-img"></a>
+                    <a href="index.html" class="logo-footer"><span class="demo-wordmark">3D-Haus</span></a>
                     <p>Hausbau im 3D-Druck</p>
                 </div>
                 <div class="footer-links">
@@ -185,8 +185,7 @@
                 </div>
                 <div class="footer-contact">
                     <h4>Kontakt</h4>
-                    <p>Email: info@home3d.ru</p>
-                    <p>Telefon: +7 (XXX) XXX-XX-XX</p>
+                    <p><a href="index.html#request-form">Formular testen</a></p>
                 </div>
             </div>
             <div class="footer-bottom">
@@ -195,7 +194,6 @@
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="../js/locale-messages.js"></script>
     <script src="../js/main.js"></script>
 </body>

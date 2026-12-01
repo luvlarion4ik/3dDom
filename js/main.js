@@ -366,6 +366,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
 
+            if (form.hasAttribute('data-local-demo')) {
+                showMessage(form, localMessage('demoReady', 'Демонстрация завершена. Заявка не отправлена.'));
+                return;
+            }
+
             // Подготовка данных для отправки
             const formData = {
                 name: name,
@@ -432,6 +437,9 @@ document.addEventListener('DOMContentLoaded', function() {
                     submitButton.textContent = originalText;
                 });
         });
+        if (form.hasAttribute('data-local-demo')) {
+            form.querySelector('button[type="submit"]').disabled = false;
+        }
     }
 
     if (requestForm) {

@@ -3773,3 +3773,16 @@ body.lightbox-open {
 .locale-nav a[aria-current="page"] {
     font-weight: 700;
 }
+
+.demo-wordmark {
+    color: var(--primary-color);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: clamp(1.125rem, 2.4vw, 1.6rem);
+    white-space: nowrap;
+}
+
+.logo-footer .demo-wordmark,
+.site-footer .footer-contact a {
+    color: inherit;
+}
