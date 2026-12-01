@@ -1,0 +1,1484 @@
+{
+  "Строительство домов методом 3D-печати. Быстро, надежно, выгодно.": {
+    "en": "3D-printed house construction. Fast, reliable and cost-effective.",
+    "es": "Construcción de casas impresas en 3D. Rápida, fiable y económica.",
+    "de": "Hausbau im 3D-Druck. Schnell, zuverlässig und kostengünstig.",
+    "fr": "Construction de maisons imprimées en 3D. Rapide, fiable et économique."
+  },
+  "Строительство домов методом 3D-печати": {
+    "en": "3D-printed house construction",
+    "es": "Construcción de casas impresas en 3D",
+    "de": "Hausbau im 3D-Druck",
+    "fr": "Construction de maisons imprimées en 3D"
+  },
+  "Меню": {
+    "en": "Menu",
+    "es": "Menú",
+    "de": "Menü",
+    "fr": "Menu"
+  },
+  "Главная": {
+    "en": "Home",
+    "es": "Inicio",
+    "de": "Startseite",
+    "fr": "Accueil"
+  },
+  "Технология": {
+    "en": "Technology",
+    "es": "Tecnología",
+    "de": "Technik",
+    "fr": "Technologie"
+  },
+  "Преимущества": {
+    "en": "Benefits",
+    "es": "Ventajas",
+    "de": "Vorteile",
+    "fr": "Avantages"
+  },
+  "Уровни готовности": {
+    "en": "Finish levels",
+    "es": "Niveles de acabado",
+    "de": "Ausbaustufen",
+    "fr": "Niveaux de finition"
+  },
+  "Ваш проект": {
+    "en": "Your project",
+    "es": "Tu proyecto",
+    "de": "Ihr Projekt",
+    "fr": "Votre projet"
+  },
+  "Оставить заявку": {
+    "en": "Request a quote",
+    "es": "Solicitar presupuesto",
+    "de": "Angebot anfragen",
+    "fr": "Demander un devis"
+  },
+  "3D-печать домов": {
+    "en": "3D-printed houses",
+    "es": "Casas impresas en 3D",
+    "de": "Häuser aus dem 3D-Drucker",
+    "fr": "Maisons imprimées en 3D"
+  },
+  "Современная технология строительства. Быстро, надёжно, выгодно.": {
+    "en": "Modern construction technology. Fast, reliable and cost-effective.",
+    "es": "Tecnología de construcción moderna. Rápida, fiable y económica.",
+    "de": "Moderne Bautechnik. Schnell, zuverlässig und kostengünstig.",
+    "fr": "Une technique de construction moderne. Rapide, fiable et économique."
+  },
+  "Узнайте больше.": {
+    "en": "Explore the details.",
+    "es": "Descubre cómo funciona.",
+    "de": "Mehr erfahren.",
+    "fr": "En savoir plus."
+  },
+  "Технология печати": {
+    "en": "Printing technology",
+    "es": "Tecnología de impresión",
+    "de": "Drucktechnik",
+    "fr": "Technique d’impression"
+  },
+  "Варианты готовности": {
+    "en": "Finish options",
+    "es": "Opciones de acabado",
+    "de": "Ausbauoptionen",
+    "fr": "Options de finition"
+  },
+  "Технология 3D-печати": {
+    "en": "3D printing technology",
+    "es": "Tecnología de impresión 3D",
+    "de": "3D-Drucktechnik",
+    "fr": "Technologie d’impression 3D"
+  },
+  "Технология строительства": {
+    "en": "Construction technology",
+    "es": "Tecnología de construcción",
+    "de": "Bautechnik",
+    "fr": "Technique de construction"
+  },
+  "Пошаговый процесс строительства": {
+    "en": "The construction process, step by step",
+    "es": "El proceso de construcción paso a paso",
+    "de": "Der Bauablauf Schritt für Schritt",
+    "fr": "Les étapes de la construction"
+  },
+  "От коробки до полной отделки": {
+    "en": "From a basic shell to a fully finished home",
+    "es": "De la estructura básica a la casa terminada",
+    "de": "Vom Rohbau bis zum bezugsfertigen Haus",
+    "fr": "Du gros œuvre à la maison entièrement finie"
+  },
+  "Почему 3D-печать.": {
+    "en": "Why 3D printing?",
+    "es": "¿Por qué imprimir en 3D?",
+    "de": "Warum 3D-Druck?",
+    "fr": "Pourquoi l’impression 3D ?"
+  },
+  "Преимущества технологии": {
+    "en": "Benefits of the technology",
+    "es": "Ventajas de la tecnología",
+    "de": "Vorteile der Technik",
+    "fr": "Avantages de la technologie"
+  },
+  "Монолитная конструкция": {
+    "en": "Monolithic structure",
+    "es": "Estructura monolítica",
+    "de": "Monolithische Konstruktion",
+    "fr": "Structure monolithique"
+  },
+  "Высокая прочность и долговечность": {
+    "en": "Strength and durability",
+    "es": "Resistencia y durabilidad",
+    "de": "Hohe Festigkeit und Langlebigkeit",
+    "fr": "Résistance et durabilité"
+  },
+  "Высокая скорость": {
+    "en": "Faster construction",
+    "es": "Construcción rápida",
+    "de": "Schneller bauen",
+    "fr": "Construction rapide"
+  },
+  "Строительство в разы быстрее традиционного": {
+    "en": "Construction several times faster than conventional methods",
+    "es": "Construcción varias veces más rápida que con métodos tradicionales",
+    "de": "Bau um ein Mehrfaches schneller als bei herkömmlichen Verfahren",
+    "fr": "Construction plusieurs fois plus rapide qu’avec les méthodes traditionnelles"
+  },
+  "Экономия средств": {
+    "en": "Cost savings",
+    "es": "Ahorro de costes",
+    "de": "Kosteneinsparung",
+    "fr": "Économies"
+  },
+  "Дешевле других технологий": {
+    "en": "Lower costs than other construction methods",
+    "es": "Menor coste que otros métodos de construcción",
+    "de": "Geringere Kosten als bei anderen Bauverfahren",
+    "fr": "Coût inférieur à celui d’autres techniques"
+  },
+  "Свобода архитектуры": {
+    "en": "Design freedom",
+    "es": "Libertad de diseño",
+    "de": "Gestaltungsfreiheit",
+    "fr": "Liberté architecturale"
+  },
+  "Любые формы и планировки": {
+    "en": "Flexible shapes and layouts",
+    "es": "Formas y distribuciones flexibles",
+    "de": "Flexible Formen und Grundrisse",
+    "fr": "Formes et plans flexibles"
+  },
+  "Звукоизоляция": {
+    "en": "Sound insulation",
+    "es": "Aislamiento acústico",
+    "de": "Schallschutz",
+    "fr": "Isolation acoustique"
+  },
+  "Отличная защита от шума": {
+    "en": "Effective noise reduction",
+    "es": "Buena protección frente al ruido",
+    "de": "Wirksamer Lärmschutz",
+    "fr": "Bonne protection contre le bruit"
+  },
+  "Теплоизоляция": {
+    "en": "Thermal insulation",
+    "es": "Aislamiento térmico",
+    "de": "Wärmedämmung",
+    "fr": "Isolation thermique"
+  },
+  "Материалы имеют высокие изоляционные свойства и не требуют дополнительной теплоизоляции": {
+    "en": "The materials provide high insulation without an extra insulating layer.",
+    "es": "Los materiales ofrecen un alto aislamiento sin necesidad de una capa adicional.",
+    "de": "Die Materialien dämmen gut, ohne dass eine zusätzliche Dämmschicht nötig ist.",
+    "fr": "Les matériaux offrent une bonne isolation sans couche supplémentaire."
+  },
+  "Оставить заявку.": {
+    "en": "Request a quote.",
+    "es": "Solicita un presupuesto.",
+    "de": "Angebot anfragen.",
+    "fr": "Demandez un devis."
+  },
+  "Заполните форму — мы свяжемся с вами": {
+    "en": "Complete the form and we’ll get in touch.",
+    "es": "Rellena el formulario y nos pondremos en contacto contigo.",
+    "de": "Füllen Sie das Formular aus. Wir melden uns bei Ihnen.",
+    "fr": "Remplissez le formulaire et nous vous recontacterons."
+  },
+  "Имя *": {
+    "en": "Name *",
+    "es": "Nombre *",
+    "de": "Name *",
+    "fr": "Nom *"
+  },
+  "Телефон *": {
+    "en": "Phone *",
+    "es": "Teléfono *",
+    "de": "Telefon *",
+    "fr": "Téléphone *"
+  },
+  "Сообщение": {
+    "en": "Message",
+    "es": "Mensaje",
+    "de": "Nachricht",
+    "fr": "Message"
+  },
+  "Отправить заявку": {
+    "en": "Send request",
+    "es": "Enviar solicitud",
+    "de": "Anfrage senden",
+    "fr": "Envoyer la demande"
+  },
+  "Навигация": {
+    "en": "Navigation",
+    "es": "Navegación",
+    "de": "Navigation",
+    "fr": "Navigation"
+  },
+  "Контакты": {
+    "en": "Contact",
+    "es": "Contacto",
+    "de": "Kontakt",
+    "fr": "Contact"
+  },
+  "Телефон: +7 (XXX) XXX-XX-XX": {
+    "en": "Phone: +7 (XXX) XXX-XX-XX",
+    "es": "Teléfono: +7 (XXX) XXX-XX-XX",
+    "de": "Telefon: +7 (XXX) XXX-XX-XX",
+    "fr": "Téléphone : +7 (XXX) XXX-XX-XX"
+  },
+  "2026. Все права защищены.": {
+    "en": "2026. All rights reserved.",
+    "es": "2026. Todos los derechos reservados.",
+    "de": "2026. Alle Rechte vorbehalten.",
+    "fr": "2026. Tous droits réservés."
+  },
+  "Технология строительства домов методом 3D-печати. Пошаговый процесс.": {
+    "en": "How 3D-printed houses are built, step by step.",
+    "es": "Cómo se construyen las casas impresas en 3D, paso a paso.",
+    "de": "So entstehen Häuser im 3D-Druck, Schritt für Schritt.",
+    "fr": "Les étapes de construction d’une maison imprimée en 3D."
+  },
+  "Технология 3D-печати.": {
+    "en": "3D printing technology.",
+    "es": "Tecnología de impresión 3D.",
+    "de": "3D-Drucktechnik.",
+    "fr": "Technologie d’impression 3D."
+  },
+  "Пошаговый процесс строительства домов методом автоматизированной 3D-печати": {
+    "en": "The step-by-step process for building houses with automated 3D printing",
+    "es": "Construcción de casas mediante impresión 3D automatizada, paso a paso",
+    "de": "Hausbau mit automatisiertem 3D-Druck, Schritt für Schritt",
+    "fr": "Construction de maisons par impression 3D automatisée, étape par étape"
+  },
+  "Этапы строительства.": {
+    "en": "Construction stages.",
+    "es": "Etapas de construcción.",
+    "de": "Bauphasen.",
+    "fr": "Étapes de construction."
+  },
+  "Шаг за шагом от фундамента до фасада": {
+    "en": "From foundation to façade",
+    "es": "De la cimentación a la fachada",
+    "de": "Vom Fundament bis zur Fassade",
+    "fr": "Des fondations à la façade"
+  },
+  "Фундаментная плита для дома, построенного методом 3D-печати": {
+    "en": "Foundation slab for a 3D-printed house",
+    "es": "Losa de cimentación para una casa impresa en 3D",
+    "de": "Bodenplatte für ein Haus aus dem 3D-Drucker",
+    "fr": "Dalle de fondation d’une maison imprimée en 3D"
+  },
+  "Фундаментная плита": {
+    "en": "Foundation slab",
+    "es": "Losa de cimentación",
+    "de": "Fundamentplatte",
+    "fr": "Dalle de fondation"
+  },
+  "Подготовка и заливка монолитной фундаментной плиты, которая служит основанием для всего дома.": {
+    "en": "We prepare and pour a monolithic slab as the foundation for the house.",
+    "es": "Preparamos y vertemos una losa monolítica que sirve de base para toda la casa.",
+    "de": "Wir bereiten eine monolithische Bodenplatte vor und betonieren sie als Fundament des Hauses.",
+    "fr": "Nous préparons et coulons une dalle monolithique qui sert de fondation à la maison."
+  },
+  "Автоматизированная печать контуров несущих стен методом 3D-печати": {
+    "en": "Automated 3D printing of load-bearing wall outlines",
+    "es": "Impresión 3D automatizada del contorno de los muros de carga",
+    "de": "Automatischer 3D-Druck der Konturen tragender Wände",
+    "fr": "Impression 3D automatisée des contours des murs porteurs"
+  },
+  "Автоматизированная печать контуров несущих стен": {
+    "en": "Automated printing of load-bearing wall outlines",
+    "es": "Impresión automatizada del contorno de los muros de carga",
+    "de": "Automatischer Druck der Konturen tragender Wände",
+    "fr": "Impression automatisée des contours des murs porteurs"
+  },
+  "Портальный 3D-принтер послойно печатает контуры несущих стен по заданному проекту.": {
+    "en": "A gantry 3D printer builds the load-bearing wall outlines layer by layer from the project plans.",
+    "es": "Una impresora 3D de pórtico imprime capa a capa el contorno de los muros de carga según el proyecto.",
+    "de": "Ein Portal-3D-Drucker druckt die Konturen tragender Wände nach Plan Schicht für Schicht.",
+    "fr": "Une imprimante 3D à portique imprime, couche par couche, les contours des murs porteurs selon les plans."
+  },
+  "Высокая точность и скорость.": {
+    "en": "High accuracy and speed.",
+    "es": "Alta precisión y velocidad.",
+    "de": "Hohe Präzision und Geschwindigkeit.",
+    "fr": "Haute précision et rapidité."
+  },
+  "Армирование стен для повышения прочности конструкции": {
+    "en": "Wall reinforcement for structural strength",
+    "es": "Refuerzo de los muros para aumentar la resistencia",
+    "de": "Bewehrung der Wände für mehr Tragfähigkeit",
+    "fr": "Armature des murs pour renforcer la structure"
+  },
+  "Армирование": {
+    "en": "Reinforcement",
+    "es": "Refuerzo",
+    "de": "Bewehrung",
+    "fr": "Armature"
+  },
+  "Армирование выполняется поэтапно между слоями печати по проектной схеме, что повышает прочность конструкции и корректно распределяет нагрузки.": {
+    "en": "Reinforcement is placed in stages between printed layers as specified in the plans. It strengthens the structure and distributes loads correctly.",
+    "es": "El refuerzo se coloca por etapas entre las capas impresas según el proyecto. Aumenta la resistencia de la estructura y distribuye las cargas.",
+    "de": "Die Bewehrung wird nach Plan schrittweise zwischen den Druckschichten eingelegt. Sie erhöht die Festigkeit und verteilt die Lasten.",
+    "fr": "L’armature est posée par étapes entre les couches imprimées, conformément au plan. Elle renforce la structure et répartit les charges."
+  },
+  "Прокладка коммуникаций внутри стен в процессе печати": {
+    "en": "Installing utilities inside the walls during printing",
+    "es": "Instalación de servicios dentro de los muros durante la impresión",
+    "de": "Verlegung der Leitungen in den Wänden während des Drucks",
+    "fr": "Passage des réseaux dans les murs pendant l’impression"
+  },
+  "Прокладка коммуникаций внутри стен": {
+    "en": "Utilities inside the walls",
+    "es": "Instalaciones dentro de los muros",
+    "de": "Leitungen in den Wänden",
+    "fr": "Réseaux intégrés aux murs"
+  },
+  "Электрика, водопровод и другие коммуникации прокладываются внутри стен в процессе печати по заранее заложенным каналам и уровням.": {
+    "en": "Electrical wiring, plumbing and other utilities are routed through predefined channels and levels in the walls as they are printed.",
+    "es": "El cableado, las tuberías y otros servicios se instalan durante la impresión por canales y niveles previstos en los muros.",
+    "de": "Elektrik, Wasser und weitere Leitungen werden beim Drucken in vorbereiteten Kanälen und Ebenen in der Wand verlegt.",
+    "fr": "L’électricité, la plomberie et les autres réseaux sont installés pendant l’impression dans des passages et à des niveaux prévus dans les murs."
+  },
+  "Заполнение полостей пенобетоном для теплоизоляции": {
+    "en": "Filling cavities with foamed concrete for insulation",
+    "es": "Relleno de huecos con hormigón celular para el aislamiento",
+    "de": "Hohlräume zur Dämmung mit Schaumbeton füllen",
+    "fr": "Remplissage isolant des cavités en béton mousse"
+  },
+  "Заполнение полостей пенобетоном": {
+    "en": "Filling cavities with foamed concrete",
+    "es": "Relleno con hormigón celular",
+    "de": "Hohlräume mit Schaumbeton füllen",
+    "fr": "Remplissage des cavités en béton mousse"
+  },
+  "Пространство между контурами стен заполняется пенобетоном для дополнительной теплоизоляции и стабилизации внутренней структуры стены.": {
+    "en": "We fill the space between the wall outlines with foamed concrete to add thermal insulation and stabilise the internal wall structure.",
+    "es": "El espacio entre los contornos se rellena con hormigón celular para mejorar el aislamiento térmico y estabilizar el interior del muro.",
+    "de": "Der Raum zwischen den Wandkonturen wird mit Schaumbeton gefüllt, um zusätzlich zu dämmen und den Wandaufbau zu stabilisieren.",
+    "fr": "L’espace entre les contours des murs est rempli de béton mousse pour améliorer l’isolation thermique et stabiliser la structure interne."
+  },
+  "Стены после 3D-печати как готовый фасад": {
+    "en": "3D-printed walls as the finished façade",
+    "es": "Muros impresos en 3D como fachada acabada",
+    "de": "3D-gedruckte Wände als fertige Fassade",
+    "fr": "Murs imprimés en 3D utilisés comme façade finie"
+  },
+  "Напечатанные стены имеют готовую фактуру и могут использоваться как финальный фасад без дополнительной отделки.": {
+    "en": "The printed texture can serve as the finished façade without additional finishing.",
+    "es": "La textura impresa puede servir de fachada definitiva sin un acabado adicional.",
+    "de": "Die gedruckte Oberfläche kann ohne weitere Bearbeitung als fertige Fassade dienen.",
+    "fr": "La texture imprimée peut servir de façade définitive sans finition supplémentaire."
+  },
+  "Процесс строительства в действии.": {
+    "en": "See the construction process.",
+    "es": "El proceso de construcción en acción.",
+    "de": "Der Bauablauf in Aktion.",
+    "fr": "Le chantier en action."
+  },
+  "Таймлапс 3D-печати дома": {
+    "en": "Time-lapse of a house being 3D printed",
+    "es": "Vídeo acelerado de la impresión 3D de una casa",
+    "de": "Zeitraffer vom 3D-Druck eines Hauses",
+    "fr": "La construction d’une maison en impression 3D en accéléré"
+  },
+  "Ваш браузер не поддерживает видео.": {
+    "en": "Your browser does not support video.",
+    "es": "Tu navegador no admite vídeo.",
+    "de": "Ihr Browser unterstützt keine Videos.",
+    "fr": "Votre navigateur ne prend pas en charge les vidéos."
+  },
+  "Воспроизвести видео": {
+    "en": "Play video",
+    "es": "Reproducir vídeo",
+    "de": "Video abspielen",
+    "fr": "Lire la vidéo"
+  },
+  "Если видео не запускается,": {
+    "en": "If the video does not play,",
+    "es": "Si el vídeo no se reproduce,",
+    "de": "Wenn das Video nicht abgespielt wird,",
+    "fr": "Si la vidéo ne se lance pas,"
+  },
+  "скачайте MP4-файл": {
+    "en": "download the MP4 file",
+    "es": "descarga el archivo MP4",
+    "de": "laden Sie die MP4-Datei herunter",
+    "fr": "téléchargez le fichier MP4"
+  },
+  "Готовы построить дом по новой технологии?": {
+    "en": "Ready to build using this technology?",
+    "es": "¿Quieres construir con esta tecnología?",
+    "de": "Möchten Sie mit dieser Technik bauen?",
+    "fr": "Prêt à construire avec cette technique ?"
+  },
+  "Преимущества технологии 3D-печати домов перед традиционным строительством.": {
+    "en": "How 3D printing compares with conventional house construction.",
+    "es": "Cómo se compara la impresión 3D con la construcción tradicional.",
+    "de": "Die Vorteile des 3D-Drucks gegenüber dem herkömmlichen Hausbau.",
+    "fr": "Les avantages de l’impression 3D par rapport à la construction classique."
+  },
+  "Почему 3D-печать домов лучше традиционного строительства": {
+    "en": "Benefits of 3D printing compared with conventional construction",
+    "es": "Ventajas de la impresión 3D frente a la construcción tradicional",
+    "de": "Vorteile des 3D-Drucks gegenüber herkömmlichen Bauverfahren",
+    "fr": "Avantages de l’impression 3D par rapport à la construction classique"
+  },
+  "Монолитная конструкция стен, напечатанных методом 3D-печати": {
+    "en": "Monolithic 3D-printed wall construction",
+    "es": "Construcción monolítica de muros impresos en 3D",
+    "de": "Monolithische 3D-gedruckte Wandkonstruktion",
+    "fr": "Construction monolithique de murs imprimés en 3D"
+  },
+  "Стены печатаются как единое целое, без швов и стыков. Это обеспечивает высокую прочность, долговечность и устойчивость к деформациям.": {
+    "en": "Walls are printed in one piece without seams or joints for strength, durability and resistance to deformation.",
+    "es": "Los muros se imprimen en una sola pieza, sin uniones ni juntas, para mejorar su resistencia y durabilidad y reducir las deformaciones.",
+    "de": "Die Wände werden ohne Fugen und Verbindungen als ein Bauteil gedruckt. Das erhöht Festigkeit, Haltbarkeit und Formstabilität.",
+    "fr": "Les murs sont imprimés d’un seul tenant sans joints. Ils gagnent en résistance, en durabilité et en stabilité."
+  },
+  "Тепло- и звукоизоляция без дополнительных материалов": {
+    "en": "Thermal and sound insulation without extra materials",
+    "es": "Aislamiento térmico y acústico sin materiales adicionales",
+    "de": "Wärme- und Schalldämmung ohne zusätzliche Materialien",
+    "fr": "Isolation thermique et acoustique sans matériaux supplémentaires"
+  },
+  "Многослойная структура стен с заполнением пенобетоном обеспечивает отличную тепло- и звукоизоляцию без необходимости дополнительных материалов.": {
+    "en": "The layered wall structure filled with foamed concrete provides thermal and sound insulation without additional materials.",
+    "es": "La estructura multicapa del muro, rellena de hormigón celular, ofrece aislamiento térmico y acústico sin utilizar materiales adicionales.",
+    "de": "Die mehrschichtige, mit Schaumbeton gefüllte Wand dämmt Wärme und Schall ohne zusätzliche Materialien.",
+    "fr": "Le mur multicouche rempli de béton mousse assure l’isolation thermique et acoustique sans matériaux supplémentaires."
+  },
+  "Свобода архитектурных решений при 3D-печати": {
+    "en": "Architectural freedom with 3D printing",
+    "es": "Libertad arquitectónica con la impresión 3D",
+    "de": "Architektonische Freiheit mit 3D-Druck",
+    "fr": "Liberté architecturale grâce à l’impression 3D"
+  },
+  "Свобода архитектурных решений": {
+    "en": "Architectural freedom",
+    "es": "Libertad arquitectónica",
+    "de": "Architektonische Freiheit",
+    "fr": "Liberté architecturale"
+  },
+  "3D-принтер может создавать любые формы и криволинейные поверхности, что открывает широкие возможности для архитектурного дизайна.": {
+    "en": "The printer can produce curved surfaces and a wide range of shapes for architectural designs.",
+    "es": "La impresora puede crear superficies curvas y una amplia variedad de formas para el diseño arquitectónico.",
+    "de": "Der Drucker kann gekrümmte Oberflächen und eine Vielzahl von Formen für architektonische Entwürfe erzeugen.",
+    "fr": "L’imprimante peut réaliser des surfaces courbes et des formes variées pour les projets architecturaux."
+  },
+  "Высокая скорость строительства методом 3D-печати": {
+    "en": "Faster construction using 3D printing",
+    "es": "Construcción más rápida con impresión 3D",
+    "de": "Schneller bauen mit 3D-Druck",
+    "fr": "Construction plus rapide avec l’impression 3D"
+  },
+  "Высокая скорость строительства": {
+    "en": "Fast construction",
+    "es": "Construcción rápida",
+    "de": "Schnelle Bauausführung",
+    "fr": "Construction rapide"
+  },
+  "Автоматизированный процесс позволяет возводить стены в несколько раз быстрее, чем при традиционном строительстве.": {
+    "en": "Automation lets us build walls several times faster than conventional methods.",
+    "es": "La automatización permite construir muros varias veces más rápido que con métodos tradicionales.",
+    "de": "Durch Automatisierung können Wände um ein Mehrfaches schneller errichtet werden als mit herkömmlichen Verfahren.",
+    "fr": "L’automatisation permet de monter les murs plusieurs fois plus vite qu’avec les méthodes classiques."
+  },
+  "Коммуникации внутри стен": {
+    "en": "Utilities in the walls",
+    "es": "Instalaciones dentro de los muros",
+    "de": "Leitungen in den Wänden",
+    "fr": "Réseaux intégrés aux murs"
+  },
+  "Электрика, водопровод и другие коммуникации прокладываются непосредственно в процессе печати, что упрощает монтаж и улучшает эстетику.": {
+    "en": "Electrical wiring, plumbing and other utilities are laid during printing, simplifying installation and keeping them out of sight.",
+    "es": "El cableado, las tuberías y otros servicios se instalan al imprimir. Esto simplifica el montaje y deja las instalaciones ocultas.",
+    "de": "Elektrik, Wasser und weitere Leitungen werden beim Drucken verlegt. Das erleichtert die Montage und hält sie außer Sicht.",
+    "fr": "L’électricité, la plomberie et les autres réseaux sont posés pendant l’impression. Cela simplifie la pose et dissimule les installations."
+  },
+  "Минимизация человеческого фактора при автоматизированной печати": {
+    "en": "Reducing manual variability with automated printing",
+    "es": "Reducción de la variabilidad manual con la impresión automatizada",
+    "de": "Weniger manuelle Schwankungen durch automatisierten Druck",
+    "fr": "Réduction de la variabilité liée au travail manuel"
+  },
+  "Минимизация человеческого фактора": {
+    "en": "Less variation from manual work",
+    "es": "Menos variación debida al trabajo manual",
+    "de": "Weniger Schwankungen durch Handarbeit",
+    "fr": "Moins de variations dues au travail manuel"
+  },
+  "Автоматизированный процесс снижает влияние человеческого фактора на качество строительства, обеспечивая стабильно высокий результат.": {
+    "en": "Automation reduces the impact of manual variation on build quality and helps keep the result consistent.",
+    "es": "La automatización reduce el efecto de la variabilidad manual en la calidad de la construcción y ayuda a mantener un resultado uniforme.",
+    "de": "Die Automatisierung verringert den Einfluss manueller Schwankungen auf die Bauqualität und sorgt für gleichmäßige Ergebnisse.",
+    "fr": "L’automatisation limite l’effet des variations manuelles sur la qualité de construction et aide à obtenir un résultat constant."
+  },
+  "Более низкая стоимость строительства методом 3D-печати": {
+    "en": "Lower construction costs with 3D printing",
+    "es": "Menor coste de construcción con impresión 3D",
+    "de": "Geringere Baukosten mit 3D-Druck",
+    "fr": "Coût de construction réduit avec l’impression 3D"
+  },
+  "Дешевле других способов строительства": {
+    "en": "Lower costs than conventional methods",
+    "es": "Menor coste que los métodos tradicionales",
+    "de": "Geringere Kosten als bei herkömmlichen Verfahren",
+    "fr": "Coût inférieur aux méthodes classiques"
+  },
+  "Экономия на материалах, времени и трудозатратах делает строительство методом 3D-печати более выгодным по сравнению с традиционными методами.": {
+    "en": "Savings in materials, time and labour make 3D construction more economical than conventional methods.",
+    "es": "El ahorro de materiales, tiempo y mano de obra hace que la construcción mediante impresión 3D resulte más económica que los métodos tradicionales.",
+    "de": "Einsparungen bei Material, Zeit und Arbeit machen den 3D-Druck wirtschaftlicher als herkömmliche Bauverfahren.",
+    "fr": "Les économies de matériaux, de temps et de main-d’œuvre rendent ce procédé plus économique que les méthodes classiques."
+  },
+  "Сравнение с традиционным строительством.": {
+    "en": "Comparison with conventional construction.",
+    "es": "Comparación con la construcción tradicional.",
+    "de": "Vergleich mit dem herkömmlichen Bau.",
+    "fr": "Comparaison avec la construction classique."
+  },
+  "3D-печать против классики": {
+    "en": "3D printing versus conventional construction",
+    "es": "Impresión 3D frente a construcción tradicional",
+    "de": "3D-Druck und herkömmlicher Bau im Vergleich",
+    "fr": "Impression 3D et construction classique"
+  },
+  "Параметр": {
+    "en": "Measure",
+    "es": "Criterio",
+    "de": "Kriterium",
+    "fr": "Critère"
+  },
+  "3D-печать": {
+    "en": "3D printing",
+    "es": "Impresión 3D",
+    "de": "3D-Druck",
+    "fr": "Impression 3D"
+  },
+  "Традиционное строительство": {
+    "en": "Conventional construction",
+    "es": "Construcción tradicional",
+    "de": "Herkömmlicher Bau",
+    "fr": "Construction classique"
+  },
+  "Скорость возведения стен": {
+    "en": "Wall construction speed",
+    "es": "Velocidad de construcción de los muros",
+    "de": "Geschwindigkeit beim Wandbau",
+    "fr": "Vitesse de construction des murs"
+  },
+  "В 8-12 раз быстрее": {
+    "en": "8–12 times faster",
+    "es": "Entre 8 y 12 veces más rápido",
+    "de": "8- bis 12-mal schneller",
+    "fr": "8 à 12 fois plus rapide"
+  },
+  "Стандартные сроки": {
+    "en": "Standard construction times",
+    "es": "Plazos estándar",
+    "de": "Übliche Bauzeiten",
+    "fr": "Délais habituels"
+  },
+  "Высокая, без утепления": {
+    "en": "High, without extra insulation",
+    "es": "Alto, sin aislamiento adicional",
+    "de": "Hoch, ohne zusätzliche Dämmung",
+    "fr": "Élevée, sans isolant supplémentaire"
+  },
+  "Требуется утепление": {
+    "en": "Insulation required",
+    "es": "Requiere aislamiento",
+    "de": "Zusätzliche Dämmung erforderlich",
+    "fr": "Isolation nécessaire"
+  },
+  "Стоимость": {
+    "en": "Cost",
+    "es": "Coste",
+    "de": "Kosten",
+    "fr": "Coût"
+  },
+  "Ниже на 15-25%": {
+    "en": "15–25% lower",
+    "es": "Un 15–25 % menor",
+    "de": "15–25 % niedriger",
+    "fr": "Inférieur de 15 à 25 %"
+  },
+  "Стандартная": {
+    "en": "Standard",
+    "es": "Estándar",
+    "de": "Standard",
+    "fr": "Standard"
+  },
+  "Архитектурная свобода": {
+    "en": "Architectural freedom",
+    "es": "Libertad arquitectónica",
+    "de": "Architektonische Freiheit",
+    "fr": "Liberté architecturale"
+  },
+  "Любые формы": {
+    "en": "Flexible shapes",
+    "es": "Formas flexibles",
+    "de": "Flexible Formen",
+    "fr": "Formes variées"
+  },
+  "Ограничена": {
+    "en": "Limited",
+    "es": "Limitada",
+    "de": "Begrenzt",
+    "fr": "Limitée"
+  },
+  "Точность": {
+    "en": "Accuracy",
+    "es": "Precisión",
+    "de": "Genauigkeit",
+    "fr": "Précision"
+  },
+  "Высокая (автоматизация)": {
+    "en": "High (automated)",
+    "es": "Alta (automatizada)",
+    "de": "Hoch (automatisiert)",
+    "fr": "Élevée (automatisée)"
+  },
+  "Зависит от мастерства": {
+    "en": "Depends on workmanship",
+    "es": "Depende de la mano de obra",
+    "de": "Hängt von der handwerklichen Ausführung ab",
+    "fr": "Dépend du savoir-faire"
+  },
+  "Убедились в преимуществах?": {
+    "en": "Interested in building with 3D printing?",
+    "es": "¿Te interesa construir con impresión 3D?",
+    "de": "Interessiert am Bauen mit 3D-Druck?",
+    "fr": "Intéressé par la construction en impression 3D ?"
+  },
+  "Уровни готовности домов: от коробки до полной отделки.": {
+    "en": "House finish levels from shell to fully finished.",
+    "es": "Niveles de acabado de la casa, desde la estructura hasta el acabado completo.",
+    "de": "Ausbaustufen vom Rohbau bis zum bezugsfertigen Haus.",
+    "fr": "Niveaux de finition du gros œuvre à la maison entièrement finie."
+  },
+  "Уровни готовности дома.": {
+    "en": "House finish levels.",
+    "es": "Niveles de acabado de la casa.",
+    "de": "Ausbaustufen des Hauses.",
+    "fr": "Niveaux de finition de la maison."
+  },
+  "Выберите оптимальный вариант готовности под ваши потребности и бюджет": {
+    "en": "Choose a finish level for your needs and budget.",
+    "es": "Elige un nivel de acabado acorde con tus necesidades y presupuesto.",
+    "de": "Wählen Sie eine Ausbaustufe, die zu Ihren Bedürfnissen und Ihrem Budget passt.",
+    "fr": "Choisissez un niveau de finition adapté à vos besoins et à votre budget."
+  },
+  "Варианты готовности.": {
+    "en": "Finish options.",
+    "es": "Opciones de acabado.",
+    "de": "Ausbauoptionen.",
+    "fr": "Options de finition."
+  },
+  "Коробка": {
+    "en": "Basic shell",
+    "es": "Estructura básica",
+    "de": "Rohbau",
+    "fr": "Gros œuvre"
+  },
+  "Уровень готовности: Коробка - фундамент, стены, кровля, окна и двери": {
+    "en": "Basic shell: foundation, walls, roof, windows and doors",
+    "es": "Estructura básica: cimentación, muros, cubierta, ventanas y puertas",
+    "de": "Rohbau: Fundament, Wände, Dach, Fenster und Türen",
+    "fr": "Gros œuvre : fondations, murs, toiture, fenêtres et portes"
+  },
+  "Что входит:": {
+    "en": "What’s included:",
+    "es": "Qué incluye:",
+    "de": "Im Leistungsumfang:",
+    "fr": "Ce qui est compris :"
+  },
+  "Фундамент": {
+    "en": "Foundation",
+    "es": "Cimentación",
+    "de": "Fundament",
+    "fr": "Fondations"
+  },
+  "Напечатанные стены": {
+    "en": "Printed walls",
+    "es": "Muros impresos",
+    "de": "Gedruckte Wände",
+    "fr": "Murs imprimés"
+  },
+  "Кровля": {
+    "en": "Roof",
+    "es": "Cubierta",
+    "de": "Dach",
+    "fr": "Toiture"
+  },
+  "Окна и двери (базовые)": {
+    "en": "Windows and doors (basic)",
+    "es": "Ventanas y puertas (básicas)",
+    "de": "Fenster und Türen (Basisausführung)",
+    "fr": "Fenêtres et portes (standard)"
+  },
+  "Минимальный уровень готовности. Подходит для тех, кто хочет выполнить отделку самостоятельно или с привлечением сторонних подрядчиков.": {
+    "en": "The basic build is suitable if you want to handle the finishing yourself or engage another contractor.",
+    "es": "La construcción básica es adecuada si prefieres realizar tú los acabados o recurrir a otro contratista.",
+    "de": "Der Rohbau eignet sich, wenn Sie den Ausbau selbst übernehmen oder andere Firmen beauftragen möchten.",
+    "fr": "Le gros œuvre convient si vous prévoyez de réaliser vous-même les finitions ou de faire appel à une autre entreprise."
+  },
+  "Теплый контур": {
+    "en": "Insulated shell",
+    "es": "Estructura aislada",
+    "de": "Gedämmter Rohbau",
+    "fr": "Gros œuvre isolé"
+  },
+  "Уровень готовности: Теплый контур - с коммуникациями и утеплением": {
+    "en": "Insulated shell with utilities and thermal insulation",
+    "es": "Estructura aislada con instalaciones y aislamiento térmico",
+    "de": "Gedämmter Rohbau mit Leitungen und Wärmedämmung",
+    "fr": "Gros œuvre isolé avec réseaux et isolation thermique"
+  },
+  "Всё из уровня \"Коробка\"": {
+    "en": "Everything in the basic shell",
+    "es": "Todo lo incluido en la estructura básica",
+    "de": "Alles aus der Ausbaustufe Rohbau",
+    "fr": "Tout ce qui est compris dans le gros œuvre"
+  },
+  "Утепление": {
+    "en": "Insulation",
+    "es": "Aislamiento",
+    "de": "Dämmung",
+    "fr": "Isolation"
+  },
+  "Внутренние коммуникации (электрика, водопровод, канализация)": {
+    "en": "Internal utilities (electrical, water and drainage)",
+    "es": "Instalaciones interiores (electricidad, agua y saneamiento)",
+    "de": "Hausinstallationen (Elektrik, Wasser und Abwasser)",
+    "fr": "Réseaux intérieurs (électricité, eau et évacuation)"
+  },
+  "Отопление": {
+    "en": "Heating",
+    "es": "Calefacción",
+    "de": "Heizung",
+    "fr": "Chauffage"
+  },
+  "Вентиляция": {
+    "en": "Ventilation",
+    "es": "Ventilación",
+    "de": "Lüftung",
+    "fr": "Ventilation"
+  },
+  "Дом готов к внутренней отделке. Все коммуникации проведены, можно приступать к финишной отделке.": {
+    "en": "All utilities are installed, so interior finishing can begin.",
+    "es": "Las instalaciones ya están listas para empezar los acabados interiores.",
+    "de": "Alle Leitungen sind verlegt. Der Innenausbau kann beginnen.",
+    "fr": "Tous les réseaux sont installés et les finitions intérieures peuvent commencer."
+  },
+  "Уровень готовности: WhiteBox - с черновой отделкой": {
+    "en": "WhiteBox level with preliminary finishes",
+    "es": "Nivel WhiteBox con acabados preliminares",
+    "de": "WhiteBox mit vorbereitendem Innenausbau",
+    "fr": "Niveau WhiteBox avec préparation des finitions"
+  },
+  "Всё из уровня \"Теплый контур\"": {
+    "en": "Everything in the insulated shell",
+    "es": "Todo lo incluido en la estructura aislada",
+    "de": "Alles aus der gedämmten Ausbaustufe",
+    "fr": "Tout ce qui est compris dans le gros œuvre isolé"
+  },
+  "Черновая отделка стен и потолков": {
+    "en": "Preliminary wall and ceiling finishes",
+    "es": "Preparación de paredes y techos",
+    "de": "Vorarbeiten an Wänden und Decken",
+    "fr": "Préparation des murs et plafonds"
+  },
+  "Стяжка пола": {
+    "en": "Floor screed",
+    "es": "Solera",
+    "de": "Estrich",
+    "fr": "Chape de sol"
+  },
+  "Базовые сантехнические приборы": {
+    "en": "Basic plumbing fixtures",
+    "es": "Aparatos sanitarios básicos",
+    "de": "Einfache Sanitärobjekte",
+    "fr": "Équipements sanitaires de base"
+  },
+  "Электрические розетки и выключатели": {
+    "en": "Electrical sockets and switches",
+    "es": "Tomas e interruptores",
+    "de": "Steckdosen und Schalter",
+    "fr": "Prises électriques et interrupteurs"
+  },
+  "Дом готов к финишной отделке. Можно сразу заезжать и делать чистовую отделку по своему вкусу.": {
+    "en": "The house is ready for final finishing. You can personalise the finishes to your taste.",
+    "es": "La casa está lista para los acabados finales. Puedes elegirlos a tu gusto.",
+    "de": "Das Haus ist für die Endarbeiten bereit. Die Oberflächen können Sie nach Ihrem Geschmack gestalten.",
+    "fr": "La maison est prête pour les finitions, que vous pouvez choisir selon vos goûts."
+  },
+  "Полная отделка": {
+    "en": "Full finish",
+    "es": "Acabado completo",
+    "de": "Komplettausbau",
+    "fr": "Finition complète"
+  },
+  "Уровень готовности: Полная отделка - готовый к заселению дом": {
+    "en": "Fully finished and ready to move in",
+    "es": "Acabado completo, lista para entrar a vivir",
+    "de": "Komplett ausgebaut und bezugsfertig",
+    "fr": "Maison entièrement finie et prête à habiter"
+  },
+  "Всё из уровня \"WhiteBox\"": {
+    "en": "Everything in WhiteBox",
+    "es": "Todo lo incluido en WhiteBox",
+    "de": "Alles aus der WhiteBox-Stufe",
+    "fr": "Tout ce qui est compris dans WhiteBox"
+  },
+  "Финишная отделка всех помещений": {
+    "en": "Final finishes in every room",
+    "es": "Acabados finales en todas las estancias",
+    "de": "Fertige Oberflächen in allen Räumen",
+    "fr": "Finitions de toutes les pièces"
+  },
+  "Напольные покрытия": {
+    "en": "Floor coverings",
+    "es": "Revestimientos de suelo",
+    "de": "Bodenbeläge",
+    "fr": "Revêtements de sol"
+  },
+  "Сантехника и мебель": {
+    "en": "Sanitary fittings and furniture",
+    "es": "Sanitarios y mobiliario",
+    "de": "Sanitärinstallationen und Möbel",
+    "fr": "Sanitaires et mobilier"
+  },
+  "Освещение": {
+    "en": "Lighting",
+    "es": "Iluminación",
+    "de": "Beleuchtung",
+    "fr": "Éclairage"
+  },
+  "Фасадная отделка": {
+    "en": "Façade finish",
+    "es": "Acabado de fachada",
+    "de": "Fassadenarbeiten",
+    "fr": "Finition de la façade"
+  },
+  "Дом полностью готов к заселению. Осталось только привезти личные вещи.": {
+    "en": "The house is ready to move into. Just bring your belongings.",
+    "es": "La casa está lista para entrar a vivir. Solo tienes que traer tus pertenencias.",
+    "de": "Das Haus ist bezugsfertig. Sie brauchen nur noch Ihre persönlichen Sachen mitzubringen.",
+    "fr": "La maison est prête à habiter. Il ne vous reste qu’à apporter vos affaires."
+  },
+  "Варианты отделки.": {
+    "en": "Finishing styles.",
+    "es": "Estilos de acabado.",
+    "de": "Einrichtungsstile.",
+    "fr": "Styles de finition."
+  },
+  "Один интерьер, разные стили отделки": {
+    "en": "One interior, different styles",
+    "es": "Un mismo interior, distintos estilos",
+    "de": "Ein Innenraum, verschiedene Stile",
+    "fr": "Un même intérieur, plusieurs styles"
+  },
+  "Стиль отделки: Современный минимализм": {
+    "en": "Finishing style: Modern minimalism",
+    "es": "Estilo de acabado: minimalismo moderno",
+    "de": "Ausbaustil: moderner Minimalismus",
+    "fr": "Style de finition : minimalisme moderne"
+  },
+  "Современный минимализм": {
+    "en": "Modern minimalism",
+    "es": "Minimalismo moderno",
+    "de": "Moderner Minimalismus",
+    "fr": "Minimalisme moderne"
+  },
+  "Стиль отделки: Классика": {
+    "en": "Finishing style: Classic",
+    "es": "Estilo de acabado: clásico",
+    "de": "Ausbaustil: klassisch",
+    "fr": "Style de finition : classique"
+  },
+  "Классика": {
+    "en": "Classic",
+    "es": "Clásico",
+    "de": "Klassisch",
+    "fr": "Classique"
+  },
+  "Стиль отделки: Скандинавский": {
+    "en": "Finishing style: Scandinavian",
+    "es": "Estilo de acabado: escandinavo",
+    "de": "Ausbaustil: skandinavisch",
+    "fr": "Style de finition : scandinave"
+  },
+  "Скандинавский": {
+    "en": "Scandinavian",
+    "es": "Escandinavo",
+    "de": "Skandinavisch",
+    "fr": "Scandinave"
+  },
+  "Стиль отделки: Лофт": {
+    "en": "Finishing style: Loft",
+    "es": "Estilo de acabado: loft",
+    "de": "Ausbaustil: Loft",
+    "fr": "Style de finition : loft"
+  },
+  "Лофт": {
+    "en": "Loft",
+    "es": "Loft",
+    "de": "Loft",
+    "fr": "Loft"
+  },
+  "Выберите свой уровень готовности.": {
+    "en": "Choose your finish level.",
+    "es": "Elige tu nivel de acabado.",
+    "de": "Wählen Sie Ihre Ausbaustufe.",
+    "fr": "Choisissez votre niveau de finition."
+  },
+  "Типовые проекты домов, построенных методом 3D-печати.": {
+    "en": "Standard designs for 3D-printed houses.",
+    "es": "Diseños estándar de casas impresas en 3D.",
+    "de": "Standardentwürfe für Häuser aus dem 3D-Drucker.",
+    "fr": "Modèles de maisons imprimées en 3D."
+  },
+  "Проекты домов": {
+    "en": "House designs",
+    "es": "Diseños de casas",
+    "de": "Hausentwürfe",
+    "fr": "Modèles de maisons"
+  },
+  "Наши проекты домов.": {
+    "en": "Our house designs.",
+    "es": "Nuestros diseños de casas.",
+    "de": "Unsere Hausentwürfe.",
+    "fr": "Nos modèles de maisons."
+  },
+  "Типовые решения для разных потребностей и бюджетов": {
+    "en": "Standard designs for different needs and budgets",
+    "es": "Diseños estándar para distintas necesidades y presupuestos",
+    "de": "Standardentwürfe für unterschiedliche Bedürfnisse und Budgets",
+    "fr": "Modèles pour différents besoins et budgets"
+  },
+  "Типовые проекты.": {
+    "en": "Standard designs.",
+    "es": "Diseños estándar.",
+    "de": "Standardentwürfe.",
+    "fr": "Modèles standard."
+  },
+  "Выберите готовое решение под ваши задачи": {
+    "en": "Find a ready-made design that fits your needs.",
+    "es": "Encuentra un diseño listo que cubra tus necesidades.",
+    "de": "Finden Sie einen fertigen Entwurf, der zu Ihren Anforderungen passt.",
+    "fr": "Trouvez un modèle qui répond à vos besoins."
+  },
+  "Проект 1: Компактный дом": {
+    "en": "Design 1: Compact house",
+    "es": "Diseño 1: casa compacta",
+    "de": "Entwurf 1: Kompakthaus",
+    "fr": "Modèle 1 : maison compacte"
+  },
+  "Площадь: 80 м² | 1 этаж": {
+    "en": "Area: 80 m² | 1 storey",
+    "es": "Superficie: 80 m² | 1 planta",
+    "de": "Fläche: 80 m² | 1 Geschoss",
+    "fr": "Surface : 80 m² | 1 niveau"
+  },
+  "3D-план дома": {
+    "en": "3D house plan",
+    "es": "Plano 3D de la casa",
+    "de": "3D-Hausplan",
+    "fr": "Plan 3D de la maison"
+  },
+  "План первого этажа": {
+    "en": "Ground floor plan",
+    "es": "Plano de la planta baja",
+    "de": "Grundriss Erdgeschoss",
+    "fr": "Plan du rez-de-chaussée"
+  },
+  "Вариант фасада 1": {
+    "en": "Façade option 1",
+    "es": "Opción de fachada 1",
+    "de": "Fassadenvariante 1",
+    "fr": "Option de façade 1"
+  },
+  "Вариант фасада 2": {
+    "en": "Façade option 2",
+    "es": "Opción de fachada 2",
+    "de": "Fassadenvariante 2",
+    "fr": "Option de façade 2"
+  },
+  "Вариант кровли": {
+    "en": "Roof option",
+    "es": "Opción de cubierta",
+    "de": "Dachvariante",
+    "fr": "Option de toiture"
+  },
+  "Описание": {
+    "en": "Description",
+    "es": "Descripción",
+    "de": "Beschreibung",
+    "fr": "Description"
+  },
+  "Компактный одноэтажный дом идеально подходит для небольшой семьи. Просторная гостиная, кухня, две спальни и санузел. Энергоэффективная планировка и современный дизайн.": {
+    "en": "A compact single-storey house for a small family with a spacious living room, kitchen, two bedrooms and a bathroom. It combines an energy-efficient layout with a modern design.",
+    "es": "Casa compacta de una planta para una familia pequeña, con salón amplio, cocina, dos dormitorios y un baño. Combina una distribución eficiente con un diseño moderno.",
+    "de": "Kompaktes eingeschossiges Haus für eine kleine Familie mit großzügigem Wohnzimmer, Küche, zwei Schlafzimmern und Bad. Der Grundriss ist energieeffizient und modern gestaltet.",
+    "fr": "Une maison compacte de plain-pied pour une petite famille, avec un séjour spacieux, une cuisine, deux chambres et une salle de bains. Le plan est moderne et économe en énergie."
+  },
+  "Площадь: 80 м²": {
+    "en": "Area: 80 m²",
+    "es": "Superficie: 80 m²",
+    "de": "Fläche: 80 m²",
+    "fr": "Surface : 80 m²"
+  },
+  "Этажность: 1": {
+    "en": "Storeys: 1",
+    "es": "Plantas: 1",
+    "de": "Geschosse: 1",
+    "fr": "Niveaux : 1"
+  },
+  "Спальни: 2": {
+    "en": "Bedrooms: 2",
+    "es": "Dormitorios: 2",
+    "de": "Schlafzimmer: 2",
+    "fr": "Chambres : 2"
+  },
+  "Санузлы: 1": {
+    "en": "Bathrooms: 1",
+    "es": "Baños: 1",
+    "de": "Bäder: 1",
+    "fr": "Salles de bains : 1"
+  },
+  "Проект 2: Семейный дом": {
+    "en": "Design 2: Family house",
+    "es": "Diseño 2: casa familiar",
+    "de": "Entwurf 2: Familienhaus",
+    "fr": "Modèle 2 : maison familiale"
+  },
+  "Площадь: 120 м² | 2 этажа": {
+    "en": "Area: 120 m² | 2 storeys",
+    "es": "Superficie: 120 m² | 2 plantas",
+    "de": "Fläche: 120 m² | 2 Geschosse",
+    "fr": "Surface : 120 m² | 2 niveaux"
+  },
+  "План двух этажей": {
+    "en": "Plans of both floors",
+    "es": "Planos de ambas plantas",
+    "de": "Grundrisse beider Geschosse",
+    "fr": "Plans des deux niveaux"
+  },
+  "План второго этажа": {
+    "en": "First floor plan",
+    "es": "Plano de la planta alta",
+    "de": "Grundriss Obergeschoss",
+    "fr": "Plan de l’étage"
+  },
+  "Вариант фасада": {
+    "en": "Façade option",
+    "es": "Opción de fachada",
+    "de": "Fassadenvariante",
+    "fr": "Option de façade"
+  },
+  "Двухэтажный дом для большой семьи. На первом этаже гостиная, кухня и технические помещения. На втором этаже три спальни и два санузла. Просторные комнаты и удобная планировка.": {
+    "en": "A two-storey home for a large family. The ground floor houses the living room, kitchen and utility rooms. The first floor has three bedrooms and two bathrooms.",
+    "es": "Casa de dos plantas para una familia grande. En la planta baja están el salón, la cocina y los cuartos técnicos. En la planta alta hay tres dormitorios y dos baños.",
+    "de": "Zweigeschossiges Haus für eine große Familie. Im Erdgeschoss liegen Wohnzimmer, Küche und Technikräume. Das Obergeschoss hat drei Schlafzimmer und zwei Bäder.",
+    "fr": "Une maison à deux niveaux pour une grande famille. Le séjour, la cuisine et les locaux techniques sont au rez-de-chaussée. Trois chambres et deux salles de bains occupent l’étage."
+  },
+  "Площадь: 120 м²": {
+    "en": "Area: 120 m²",
+    "es": "Superficie: 120 m²",
+    "de": "Fläche: 120 m²",
+    "fr": "Surface : 120 m²"
+  },
+  "Этажность: 2": {
+    "en": "Storeys: 2",
+    "es": "Plantas: 2",
+    "de": "Geschosse: 2",
+    "fr": "Niveaux : 2"
+  },
+  "Спальни: 3": {
+    "en": "Bedrooms: 3",
+    "es": "Dormitorios: 3",
+    "de": "Schlafzimmer: 3",
+    "fr": "Chambres : 3"
+  },
+  "Санузлы: 2": {
+    "en": "Bathrooms: 2",
+    "es": "Baños: 2",
+    "de": "Bäder: 2",
+    "fr": "Salles de bains : 2"
+  },
+  "Проект 3: Дом с цоколем": {
+    "en": "Design 3: House with basement",
+    "es": "Diseño 3: casa con sótano",
+    "de": "Entwurf 3: Haus mit Keller",
+    "fr": "Modèle 3 : maison avec sous-sol"
+  },
+  "Площадь: 150 м² | 2 этажа + цоколь": {
+    "en": "Area: 150 m² | 2 storeys and basement",
+    "es": "Superficie: 150 m² | 2 plantas y sótano",
+    "de": "Fläche: 150 m² | 2 Geschosse und Keller",
+    "fr": "Surface : 150 m² | 2 niveaux et sous-sol"
+  },
+  "Цокольный этаж": {
+    "en": "Basement",
+    "es": "Sótano",
+    "de": "Kellergeschoss",
+    "fr": "Sous-sol"
+  },
+  "Дом с цокольным этажом для максимального использования площади участка. Цоколь можно использовать как гараж, мастерскую или зону отдыха. Два жилых этажа с просторными помещениями.": {
+    "en": "A basement makes better use of the plot and can serve as a garage, workshop or recreation area. The two living floors have spacious rooms.",
+    "es": "El sótano permite aprovechar mejor la parcela y puede utilizarse como garaje, taller o zona de ocio. Las dos plantas habitables tienen estancias amplias.",
+    "de": "Der Keller nutzt das Grundstück besser aus und kann als Garage, Werkstatt oder Freizeitraum dienen. Die beiden Wohngeschosse bieten großzügige Räume.",
+    "fr": "Le sous-sol optimise l’usage du terrain et peut servir de garage, d’atelier ou d’espace de loisirs. Les deux niveaux habitables offrent des pièces spacieuses."
+  },
+  "Площадь: 150 м²": {
+    "en": "Area: 150 m²",
+    "es": "Superficie: 150 m²",
+    "de": "Fläche: 150 m²",
+    "fr": "Surface : 150 m²"
+  },
+  "Этажность: 2 + цоколь": {
+    "en": "Storeys: 2 and basement",
+    "es": "Plantas: 2 y sótano",
+    "de": "Geschosse: 2 und Keller",
+    "fr": "Niveaux : 2 et sous-sol"
+  },
+  "Спальни: 4": {
+    "en": "Bedrooms: 4",
+    "es": "Dormitorios: 4",
+    "de": "Schlafzimmer: 4",
+    "fr": "Chambres : 4"
+  },
+  "Санузлы: 3": {
+    "en": "Bathrooms: 3",
+    "es": "Baños: 3",
+    "de": "Bäder: 3",
+    "fr": "Salles de bains : 3"
+  },
+  "Проект 4: Элитный дом": {
+    "en": "Design 4: Premium house",
+    "es": "Diseño 4: casa prémium",
+    "de": "Entwurf 4: Premiumhaus",
+    "fr": "Modèle 4 : maison haut de gamme"
+  },
+  "Площадь: 200 м² | 2 этажа": {
+    "en": "Area: 200 m² | 2 storeys",
+    "es": "Superficie: 200 m² | 2 plantas",
+    "de": "Fläche: 200 m² | 2 Geschosse",
+    "fr": "Surface : 200 m² | 2 niveaux"
+  },
+  "Просторный двухэтажный дом премиум-класса. Большая гостиная с камином, просторная кухня-столовая, кабинет, четыре спальни, три санузла. Возможность индивидуальной планировки.": {
+    "en": "A spacious two-storey house with a fireplace in the living room, a large kitchen-diner, a study, four bedrooms and three bathrooms. The layout can be customised.",
+    "es": "Casa amplia de dos plantas, con chimenea en el salón, cocina-comedor grande, despacho, cuatro dormitorios y tres baños. La distribución puede personalizarse.",
+    "de": "Großzügiges Haus mit zwei Geschossen, Wohnzimmer mit Kamin, großer Wohnküche, Arbeitszimmer, vier Schlafzimmern und drei Bädern. Der Grundriss lässt sich individuell anpassen.",
+    "fr": "Une maison spacieuse à deux niveaux, avec cheminée dans le séjour, grande cuisine-salle à manger, bureau, quatre chambres et trois salles de bains. Le plan est personnalisable."
+  },
+  "Площадь: 200 м²": {
+    "en": "Area: 200 m²",
+    "es": "Superficie: 200 m²",
+    "de": "Fläche: 200 m²",
+    "fr": "Surface : 200 m²"
+  },
+  "Проект 5: Экономичный дом": {
+    "en": "Design 5: Budget-friendly house",
+    "es": "Diseño 5: casa económica",
+    "de": "Entwurf 5: Preisgünstiges Haus",
+    "fr": "Modèle 5 : maison économique"
+  },
+  "Площадь: 60 м² | 1 этаж": {
+    "en": "Area: 60 m² | 1 storey",
+    "es": "Superficie: 60 m² | 1 planta",
+    "de": "Fläche: 60 m² | 1 Geschoss",
+    "fr": "Surface : 60 m² | 1 niveau"
+  },
+  "Компактный и экономичный одноэтажный дом для небольшой семьи или дачи. Оптимальная планировка с гостиной, кухней, спальней и санузлом. Идеальное соотношение цены и качества.": {
+    "en": "A compact, economical single-storey house for a small family or holiday use. Its efficient layout includes a living room, kitchen, bedroom and bathroom.",
+    "es": "Casa compacta y económica de una planta para una familia pequeña o para vacaciones. La distribución incluye salón, cocina, dormitorio y baño.",
+    "de": "Kompaktes, preisgünstiges Haus mit einem Geschoss für eine kleine Familie oder als Ferienhaus. Der Grundriss umfasst Wohnzimmer, Küche, Schlafzimmer und Bad.",
+    "fr": "Une maison de plain-pied compacte et économique pour une petite famille ou les vacances. Le plan comprend un séjour, une cuisine, une chambre et une salle de bains."
+  },
+  "Площадь: 60 м²": {
+    "en": "Area: 60 m²",
+    "es": "Superficie: 60 m²",
+    "de": "Fläche: 60 m²",
+    "fr": "Surface : 60 m²"
+  },
+  "Спальни: 1": {
+    "en": "Bedrooms: 1",
+    "es": "Dormitorios: 1",
+    "de": "Schlafzimmer: 1",
+    "fr": "Chambres : 1"
+  },
+  "Предыдущий проект": {
+    "en": "Previous design",
+    "es": "Diseño anterior",
+    "de": "Vorheriger Entwurf",
+    "fr": "Modèle précédent"
+  },
+  "Следующий проект": {
+    "en": "Next design",
+    "es": "Diseño siguiente",
+    "de": "Nächster Entwurf",
+    "fr": "Modèle suivant"
+  },
+  "Заинтересовал проект?": {
+    "en": "Interested in a design?",
+    "es": "¿Te interesa algún diseño?",
+    "de": "Interessiert an einem Entwurf?",
+    "fr": "Un modèle vous intéresse ?"
+  },
+  "Реализация индивидуального проекта дома методом 3D-печати.": {
+    "en": "Design and construction of a custom 3D-printed house.",
+    "es": "Diseño y construcción de una casa a medida impresa en 3D.",
+    "de": "Planung und Bau eines individuellen Hauses im 3D-Druck.",
+    "fr": "Conception et construction d’une maison sur mesure en impression 3D."
+  },
+  "Ваш проект — мы строим.": {
+    "en": "We build your custom design.",
+    "es": "Construimos tu proyecto a medida.",
+    "de": "Wir bauen Ihr individuelles Haus.",
+    "fr": "Nous construisons votre maison sur mesure."
+  },
+  "Реализуем индивидуальный проект дома методом 3D-печати": {
+    "en": "We bring your own house design to life with 3D printing.",
+    "es": "Construimos tu casa a medida mediante impresión 3D.",
+    "de": "Wir setzen Ihren individuellen Hausentwurf im 3D-Druck um.",
+    "fr": "Nous réalisons votre projet de maison en impression 3D."
+  },
+  "Процесс реализации.": {
+    "en": "How we build it.",
+    "es": "Cómo lo construimos.",
+    "de": "So bauen wir.",
+    "fr": "Les étapes de votre projet."
+  },
+  "От идеи до готового дома": {
+    "en": "From concept to completed home",
+    "es": "De la idea a la casa terminada",
+    "de": "Von der Idee bis zum fertigen Haus",
+    "fr": "De l’idée à la maison terminée"
+  },
+  "Проектирование индивидуального дома": {
+    "en": "Custom house design",
+    "es": "Diseño de una casa a medida",
+    "de": "Individueller Hausentwurf",
+    "fr": "Conception d’une maison sur mesure"
+  },
+  "1. Проектирование": {
+    "en": "1. Design",
+    "es": "1. Diseño",
+    "de": "1. Planung",
+    "fr": "1. Conception"
+  },
+  "Разработка индивидуального проекта на основе ваших требований и пожеланий. Создание 2D-чертежей и 3D-визуализации.": {
+    "en": "We develop a custom design from your requirements and preferences, with 2D plans and 3D visualisations.",
+    "es": "Preparamos un diseño a medida según tus necesidades y preferencias, con planos en 2D y visualizaciones en 3D.",
+    "de": "Wir erstellen den Entwurf nach Ihren Anforderungen und Wünschen, mit 2D-Zeichnungen und 3D-Visualisierungen.",
+    "fr": "Nous établissons un projet selon vos besoins et vos préférences, avec des plans 2D et des visualisations 3D."
+  },
+  "Фундамент для индивидуального проекта": {
+    "en": "Foundation for a custom house",
+    "es": "Cimentación para una casa a medida",
+    "de": "Fundament für ein individuelles Haus",
+    "fr": "Fondations d’une maison sur mesure"
+  },
+  "2. Фундамент": {
+    "en": "2. Foundation",
+    "es": "2. Cimentación",
+    "de": "2. Fundament",
+    "fr": "2. Fondations"
+  },
+  "Подготовка участка и заливка монолитной фундаментной плиты согласно проекту.": {
+    "en": "We prepare the site and pour a monolithic slab according to the plans.",
+    "es": "Preparamos el terreno y vertemos una losa monolítica según el proyecto.",
+    "de": "Wir bereiten das Grundstück vor und betonieren eine monolithische Bodenplatte nach Plan.",
+    "fr": "Nous préparons le terrain et coulons une dalle monolithique selon le plan."
+  },
+  "3D-печать стен для индивидуального проекта": {
+    "en": "3D printing walls for a custom house",
+    "es": "Impresión 3D de los muros de una casa a medida",
+    "de": "3D-Druck der Wände für ein individuelles Haus",
+    "fr": "Impression 3D des murs d’une maison sur mesure"
+  },
+  "3. 3D-печать": {
+    "en": "3. 3D printing",
+    "es": "3. Impresión 3D",
+    "de": "3. 3D-Druck",
+    "fr": "3. Impression 3D"
+  },
+  "Автоматизированная печать стен по вашему проекту с использованием портального 3D-принтера.": {
+    "en": "A gantry 3D printer builds the walls automatically according to your design.",
+    "es": "Una impresora 3D de pórtico construye automáticamente los muros según tu diseño.",
+    "de": "Ein Portal-3D-Drucker druckt die Wände automatisch nach Ihrem Entwurf.",
+    "fr": "Une imprimante 3D à portique réalise automatiquement les murs selon votre plan."
+  },
+  "Готовый дом индивидуального проекта": {
+    "en": "Completed custom house",
+    "es": "Casa a medida terminada",
+    "de": "Fertiges individuelles Haus",
+    "fr": "Maison sur mesure terminée"
+  },
+  "4. Готовый дом": {
+    "en": "4. Completed house",
+    "es": "4. Casa terminada",
+    "de": "4. Fertiges Haus",
+    "fr": "4. Maison terminée"
+  },
+  "Завершение строительства, отделка и сдача объекта в соответствии с выбранным уровнем готовности.": {
+    "en": "We complete construction and finishing and hand over the house at the agreed finish level.",
+    "es": "Terminamos la construcción y los acabados y entregamos la casa con el nivel acordado.",
+    "de": "Wir schließen Bau und Ausbau ab und übergeben das Haus in der vereinbarten Ausbaustufe.",
+    "fr": "Nous terminons la construction et livrons la maison au niveau de finition convenu."
+  },
+  "Почему индивидуальный проект?": {
+    "en": "Why choose a custom design?",
+    "es": "¿Por qué elegir un diseño a medida?",
+    "de": "Warum ein individueller Entwurf?",
+    "fr": "Pourquoi choisir le sur-mesure ?"
+  },
+  "Преимущества персонального подхода": {
+    "en": "Benefits of a tailored approach",
+    "es": "Ventajas de un enfoque personalizado",
+    "de": "Vorteile individueller Planung",
+    "fr": "Avantages d’un accompagnement sur mesure"
+  },
+  "Уникальная планировка": {
+    "en": "A layout made for you",
+    "es": "Una distribución adaptada a ti",
+    "de": "Ein Grundriss nach Ihren Wünschen",
+    "fr": "Un plan adapté à vos besoins"
+  },
+  "Реализуем любые ваши идеи и требования к планировке и дизайну.": {
+    "en": "We build around your layout and design requirements.",
+    "es": "Construimos según tus necesidades de distribución y diseño.",
+    "de": "Wir planen nach Ihren Vorstellungen zu Grundriss und Gestaltung.",
+    "fr": "Nous construisons selon vos besoins en matière de plan et d’aménagement."
+  },
+  "Учет участка": {
+    "en": "Designed for the site",
+    "es": "Diseño adaptado al terreno",
+    "de": "An das Grundstück angepasst",
+    "fr": "Adapté au terrain"
+  },
+  "Проект разрабатывается с учетом особенностей вашего участка и ландшафта.": {
+    "en": "We design around the features of your plot and the surrounding landscape.",
+    "es": "Diseñamos teniendo en cuenta las características de tu parcela y su entorno.",
+    "de": "Wir berücksichtigen die Eigenschaften Ihres Grundstücks und seiner Umgebung.",
+    "fr": "Nous tenons compte des caractéristiques de votre terrain et du paysage environnant."
+  },
+  "3D-печать позволяет создавать любые формы и криволинейные поверхности.": {
+    "en": "3D printing can produce a range of shapes and curved surfaces.",
+    "es": "La impresión 3D permite crear diversas formas y superficies curvas.",
+    "de": "Mit 3D-Druck sind unterschiedliche Formen und gekrümmte Oberflächen möglich.",
+    "fr": "L’impression 3D permet de créer des formes variées et des surfaces courbes."
+  },
+  "Профессиональная поддержка": {
+    "en": "Professional support",
+    "es": "Apoyo profesional",
+    "de": "Professionelle Begleitung",
+    "fr": "Accompagnement professionnel"
+  },
+  "Полное сопровождение проекта от идеи до сдачи объекта.": {
+    "en": "We support the project from the first concept to handover.",
+    "es": "Te acompañamos desde la idea hasta la entrega.",
+    "de": "Wir begleiten Ihr Projekt von der ersten Idee bis zur Übergabe.",
+    "fr": "Nous vous accompagnons de l’idée à la livraison."
+  },
+  "Оставить заявку на индивидуальный проект.": {
+    "en": "Request a quote for a custom project.",
+    "es": "Solicita presupuesto para un proyecto a medida.",
+    "de": "Angebot für ein individuelles Projekt anfragen.",
+    "fr": "Demandez un devis pour un projet sur mesure."
+  },
+  "Расскажите о вашем проекте, и мы подготовим предложение": {
+    "en": "Tell us about your project and we’ll prepare an offer.",
+    "es": "Cuéntanos tu proyecto y prepararemos una oferta.",
+    "de": "Schildern Sie uns Ihr Vorhaben. Wir erstellen ein Angebot.",
+    "fr": "Décrivez votre projet et nous préparerons une offre."
+  },
+  "Площадь дома (м²)": {
+    "en": "House area (m²)",
+    "es": "Superficie de la casa (m²)",
+    "de": "Hausfläche (m²)",
+    "fr": "Surface de la maison (m²)"
+  },
+  "Количество этажей": {
+    "en": "Number of storeys",
+    "es": "Número de plantas",
+    "de": "Anzahl der Geschosse",
+    "fr": "Nombre de niveaux"
+  },
+  "Выберите": {
+    "en": "Select an option",
+    "es": "Selecciona una opción",
+    "de": "Bitte auswählen",
+    "fr": "Sélectionnez une option"
+  },
+  "1 этаж": {
+    "en": "1 storey",
+    "es": "1 planta",
+    "de": "1 Geschoss",
+    "fr": "1 niveau"
+  },
+  "2 этажа": {
+    "en": "2 storeys",
+    "es": "2 plantas",
+    "de": "2 Geschosse",
+    "fr": "2 niveaux"
+  },
+  "3 этажа": {
+    "en": "3 storeys",
+    "es": "3 plantas",
+    "de": "3 Geschosse",
+    "fr": "3 niveaux"
+  },
+  "Уровень готовности": {
+    "en": "Finish level",
+    "es": "Nivel de acabado",
+    "de": "Ausbaustufe",
+    "fr": "Niveau de finition"
+  },
+  "Опишите ваш проект": {
+    "en": "Describe your project",
+    "es": "Describe tu proyecto",
+    "de": "Beschreiben Sie Ihr Projekt",
+    "fr": "Décrivez votre projet"
+  },
+  "Расскажите о ваших требованиях, пожеланиях, особенностях участка...": {
+    "en": "Tell us about your requirements, preferences and site conditions…",
+    "es": "Cuéntanos tus requisitos, preferencias y las características del terreno…",
+    "de": "Beschreiben Sie Ihre Anforderungen, Wünsche und Besonderheiten des Grundstücks…",
+    "fr": "Précisez vos besoins, vos préférences et les caractéristiques du terrain…"
+  },
+  "Файл проекта (план, эскиз, ТЗ)": {
+    "en": "Project file (plan, sketch or specification)",
+    "es": "Archivo del proyecto (plano, boceto o especificaciones)",
+    "de": "Projektdatei (Plan, Skizze oder Leistungsbeschreibung)",
+    "fr": "Fichier du projet (plan, croquis ou cahier des charges)"
+  },
+  "Допустимые форматы: PDF, DOC, JPG, PNG, DWG, DXF, ZIP, RAR. Максимум: 45 МБ.": {
+    "en": "Accepted formats: PDF, DOC, JPG, PNG, DWG, DXF, ZIP, RAR. Maximum: 45 MB.",
+    "es": "Formatos admitidos: PDF, DOC, JPG, PNG, DWG, DXF, ZIP, RAR. Máximo: 45 MB.",
+    "de": "Zulässige Formate: PDF, DOC, JPG, PNG, DWG, DXF, ZIP, RAR. Maximum: 45 MB.",
+    "fr": "Formats acceptés : PDF, DOC, JPG, PNG, DWG, DXF, ZIP, RAR. Taille maximale : 45 Mo."
+  }
+}

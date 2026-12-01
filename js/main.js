@@ -1,3 +1,8 @@
+const localizedEdition = document.documentElement.lang !== 'ru';
+function localMessage(id, fallback, value = '') {
+    return (window.dom3dMessages?.[id] ?? fallback).replace('{value}', () => value);
+}
+
 // ============================================
 // Конфигурация Telegram
 // ============================================
@@ -286,7 +291,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     function validatePhone(phone) {
         const phoneRegex = /^[\d\s\-\+\(\)]+$/;
-        return phoneRegex.test(phone) && phone.replace(/\D/g, '').length >= 10;
+        const digits = phone.replace(/\D/g, '').length;
+        return phoneRegex.test(phone) && (localizedEdition ? digits >= 7 && digits <= 15 : digits >= 10);
     }
 
     function validateEmail(email) {
@@ -304,6 +310,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         const messageDiv = document.createElement('div');
         messageDiv.className = `form-message ${isError ? 'error' : 'success'}`;
+        messageDiv.setAttribute('role', isError ? 'alert' : 'status');
         messageDiv.textContent = message;
         messageDiv.style.cssText = `
             padding: 1rem;
@@ -335,27 +342,27 @@ document.addEventListener('DOMContentLoaded', function() {
 
             // Валидация
             if (!name) {
-                showMessage(form, 'Пожалуйста, укажите ваше имя', true);
+                showMessage(form, localMessage('name', 'Пожалуйста, укажите ваше имя'), true);
                 return;
             }
 
             if (!phone) {
-                showMessage(form, 'Пожалуйста, укажите ваш телефон', true);
+                showMessage(form, localMessage('phone', 'Пожалуйста, укажите ваш телефон'), true);
                 return;
             }
 
             if (!validatePhone(phone)) {
-                showMessage(form, 'Пожалуйста, укажите корректный номер телефона', true);
+                showMessage(form, localMessage('invalidPhone', 'Пожалуйста, укажите корректный номер телефона'), true);
                 return;
             }
 
             if (email && !validateEmail(email)) {
-                showMessage(form, 'Пожалуйста, укажите корректный email', true);
+                showMessage(form, localMessage('invalidEmail', 'Пожалуйста, укажите корректный email'), true);
                 return;
             }
 
             if (formName === 'custom' && projectFile && projectFile.size > maxFileSizeMb * 1024 * 1024) {
-                showMessage(form, `Файл слишком большой. Максимум ${maxFileSizeMb} МБ`, true);
+                showMessage(form, localMessage('fileTooLarge', 'Файл слишком большой. Максимум {value} МБ', maxFileSizeMb), true);
                 return;
             }
 
@@ -384,7 +391,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const submitButton = form.querySelector('button[type="submit"]');
             const originalText = submitButton.textContent;
             submitButton.disabled = true;
-            submitButton.textContent = 'Отправка...';
+            submitButton.textContent = localMessage('sending', 'Отправка...');
 
             sendToTelegram(formData)
                 .then(() => {
@@ -397,9 +404,9 @@ document.addEventListener('DOMContentLoaded', function() {
                 })
                 .then(result => {
                     if (result.fileUploaded === false) {
-                        showMessage(form, 'Заявка отправлена, но файл не прикрепился. Проверьте формат/размер файла или отправьте его повторно.', true);
+                        showMessage(form, localMessage('uploadFailed', 'Заявка отправлена, но файл не прикрепился. Проверьте формат/размер файла или отправьте его повторно.'), true);
                     } else {
-                        showMessage(form, 'Спасибо! Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время.', false);
+                        showMessage(form, localMessage('sent', 'Спасибо! Ваша заявка отправлена. Мы свяжемся с вами в ближайшее время.'), false);
                         form.reset();
                     }
                     // Дублирование заявки на почту через EmailJS (если настроено)
@@ -415,9 +422,9 @@ document.addEventListener('DOMContentLoaded', function() {
                 .catch(error => {
                     console.error('Ошибка отправки в Telegram:', error);
                     if (error && error.message && error.message.includes('Telegram не настроен')) {
-                        showMessage(form, 'Форма временно недоступна: Telegram не настроен. Свяжитесь с нами по телефону.', true);
+                        showMessage(form, localMessage('unavailable', 'Форма временно недоступна: Telegram не настроен. Свяжитесь с нами по телефону.'), true);
                     } else {
-                        showMessage(form, 'Ошибка отправки. Попробуйте позже или свяжитесь с нами по телефону.', true);
+                        showMessage(form, localMessage('sendFailed', 'Ошибка отправки. Попробуйте позже или свяжитесь с нами по телефону.'), true);
                     }
                 })
                 .finally(() => {
@@ -438,7 +445,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (projectFileInput && projectFileName) {
             projectFileInput.addEventListener('change', function() {
                 const selectedFile = projectFileInput.files?.[0];
-                projectFileName.textContent = selectedFile ? `Выбран файл: ${selectedFile.name}` : '';
+                projectFileName.textContent = selectedFile ? localMessage('fileSelected', 'Выбран файл: {value}', selectedFile.name) : '';
             });
         }
 
@@ -481,6 +488,7 @@ document.addEventListener('DOMContentLoaded', function() {
 // ============================================
 
 document.addEventListener('DOMContentLoaded', function() {
+    if (localizedEdition) return;
     const phoneInputs = document.querySelectorAll('input[type="tel"]');
     
     phoneInputs.forEach(input => {
@@ -545,7 +553,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const lightbox = document.createElement('div');
         lightbox.className = 'image-lightbox';
         lightbox.innerHTML = `
-            <button type="button" class="image-lightbox-close" aria-label="Закрыть">×</button>
+            <button type="button" class="image-lightbox-close" aria-label="${localMessage('close', 'Закрыть')}">×</button>
             <img src="" alt="">
         `;
         document.body.appendChild(lightbox);

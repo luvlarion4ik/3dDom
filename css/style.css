@@ -3747,3 +3747,29 @@ body.lightbox-open {
         min-width: 0;
     }
 }
+
+.locale-nav {
+    max-width: 1200px;
+    padding: 0 1.25rem 1.5rem;
+    margin-inline: auto;
+}
+
+.locale-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.locale-nav a {
+    display: inline-block;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: .22em;
+}
+
+.locale-nav a[aria-current="page"] {
+    font-weight: 700;
+}
